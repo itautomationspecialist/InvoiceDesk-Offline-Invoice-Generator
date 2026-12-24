@@ -1,0 +1,19 @@
+# Local business records and generated invoice outputs (never commit these)
+invoicedesk.json
+invoicedesk.previous.json
+invoicedesk-backup-*.json
+customers.csv
+invoices.csv
+invoice-items.csv
+payments.csv
+expenses.csv
+report_*.csv
+pdf/
+InvoiceDeskData/
+# Developer-only local files
+node_modules/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+Thumbs.db
